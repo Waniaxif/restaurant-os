@@ -1,6 +1,14 @@
 @import "tailwindcss";
 
+@theme {
+  --color-brand-primary: #d32f2f;
+  --color-brand-secondary: #e65100;
+  --color-brand-surface: #ffffff;
+  --color-brand-background: #f9fafb;
+}
+
 :root {
+  color-scheme: light;
   --background: #ffffff;
   --foreground: #171717;
 }
@@ -20,7 +28,6 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-brand-background);
+  color: #1f2937; /* Tailwind gray-800 */
 }
